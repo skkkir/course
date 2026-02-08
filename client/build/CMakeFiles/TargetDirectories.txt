@@ -1,0 +1,3 @@
+/home/danilglock-18/test1/client/build/CMakeFiles/client.dir
+/home/danilglock-18/test1/client/build/CMakeFiles/edit_cache.dir
+/home/danilglock-18/test1/client/build/CMakeFiles/rebuild_cache.dir
